@@ -59,7 +59,7 @@ export const person = {
     lastName: "Martynyshyn",
     handle: "mkzxsm",
     role: "Junior Full-Stack Developer",
-    university: "Ivan Franko National University, Lviv",
+    university: "Ivan Franko National University of Lviv",
     degree: "Cybersecurity",
     location: "Lviv, UA 🇺🇦",
     bio: "Building fast, user-friendly web apps and cross-platform mobile solutions. Cybersecurity student. Linux power user. Open-source enthusiast.",
@@ -94,11 +94,11 @@ export const navLinks: NavLink[] = [
 export const heroTerminalLines: HeroTerminalLine[] = [
     {
         command: "whoami",
-        output: `${person.name} — ${person.role}`,
+        output: `${person.name} | ${person.role}`,
     },
     {
         command: "uname -r",
-        output: `CS student @ ${person.university}`,
+        output: `Cybersecurity student @ ${person.university}`,
     },
 ];
 
@@ -113,9 +113,9 @@ export const aboutHeadline = "A developer who loves to go";
 export const aboutHeadlineAccent = "deep";
 
 export const aboutParagraphs = [
-    `Hi! I'm Maksym — from Zolochiv, based in Lviv. I study *Cybersecurity* at Ivan Franko National University and work as a freelance Full-Stack developer.`,
-    `I build modern web apps with ~React~ and ~TypeScript~, backend with ~PHP~, and cross-platform mobile apps on ~Flutter~.`,
-    `I believe in understanding my tools deeply — that's why I work on *Linux*, write system-level utilities in ~C++~, and constantly explore algorithms and low-level systems.`,
+    `Hi! I'm Maksym, from Zolochiv and based in Lviv. I study *Cybersecurity* at Ivan Franko National University of Lviv and build most of the student union website as part of the Profkom IT team.`,
+    `I build modern web apps with ~React~ and ~TypeScript~, backends with ~.NET~ and ~PHP~, and cross-platform mobile apps with ~Flutter~.`,
+    `I believe in understanding my tools deeply. That's why I work on *Linux*, write system-level utilities in ~C++~, and keep exploring algorithms and low-level systems.`,
 ];
 
 export const aboutTags: AboutTag[] = [{ label: person.location }, { label: "Open to work" }, { label: "Freelance" }];
