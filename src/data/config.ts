@@ -118,7 +118,7 @@ export const aboutParagraphs = [
     `I believe in understanding my tools deeply. That's why I work on *Linux*, write system-level utilities in ~C++~, and keep exploring algorithms and low-level systems.`,
 ];
 
-export const aboutTags: AboutTag[] = [{ label: person.location }, { label: "Open to work" }, { label: "Freelance" }];
+export const aboutTags: AboutTag[] = [{ label: person.location }, { label: "Open to work" }];
 
 export const stats: Stat[] = [
     { label: "Years coding", value: "2+" },
