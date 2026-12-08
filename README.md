@@ -7,7 +7,7 @@ Portfolio website of Maksym Martynyshyn, Junior Full-Stack Web Developer & Cyber
 - **Framework:** [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
 - **Bundler:** [Vite](https://vite.dev/)
 - **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
-- **Deployment:** [Vercel](https://vercel.com/)
+- **Deployment:** self-hosted on [Coolify](https://coolify.io/) (Docker)
 
 ## 🛠️ Local Development
 
@@ -31,6 +31,17 @@ Preview production build:
 npm run preview
 ```
 
-## 📦 Deployment to Vercel
+## 📦 Deployment (Coolify)
 
-The project is connected to Vercel and deploys automatically on every push to the `main` branch.
+The app is built with the included `Dockerfile`. In production, `server.ts` (run with plain Node 24) serves the built `dist/` and the Notion-backed endpoints `/api/projects` and `/api/skills`.
+
+In Coolify:
+- **Build Pack:** Dockerfile
+- **Port:** `3000`
+- **Environment variables:** `NOTION_API_KEY`, `NOTION_DATABASE_ID`, `NOTION_SKILLS_DATABASE_ID`
+
+Run the production server locally:
+```bash
+npm run build
+node --env-file=.env server.ts
+```
